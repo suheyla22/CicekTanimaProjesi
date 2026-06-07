@@ -1,0 +1,7 @@
+node_modules/
+dataset/
+*.pth
+__pycache__/
+.env
+.expo/
+egitim_grafigi.png

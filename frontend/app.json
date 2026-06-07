@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Çiçek Tanıma",
+    "slug": "cicek-tanima",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        },
+        "NSPhotoLibraryUsageDescription": "Çiçek fotoğrafı seçmek için galeri erişimine ihtiyacımız var.",
+        "NSPhotoLibraryAddUsageDescription": "Fotoğraf kaydetmek için galeri erişimine ihtiyacımız var."
+      }
+    },
+    "android": {
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Çiçek fotoğrafı seçmek için galeri erişimine ihtiyacımız var."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Çiçek fotoğrafı çekmek için kamera erişimine ihtiyacımız var."
+        }
+      ]
+    ]
+  }
+}
